@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Dashboard</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="assessment.html">Assessment</a>
+        <a href="workout-plans.html">Workout Plans</a>
+        <a href="diet-plans.html">Diet Plans</a>
+        <a href="pricing.html">Pricing</a>
+    </nav>
+
+    <main class="dashboard-page">
+        <section class="dashboard-header">
+            <div>
+                <p class="dashboard-kicker">Member Dashboard</p>
+                <h1 id="dashboardTitle">Your Fitness Snapshot</h1>
+            </div>
+            <button type="button" class="reset-btn" onclick="window.location.href='assessment.html';">Update Profile</button>
+        </section>
+
+        <section class="dashboard-empty" id="dashboardEmpty" style="display: none;">
+            <h2>Sign in to view your dashboard</h2>
+            <p>Your saved assessment, workout history, and subscription details will appear here once you log in.</p>
+            <button type="button" class="assessment-btn" onclick="window.location.href='assessment.html';">Login or Create Account</button>
+        </section>
+
+        <section id="dashboardContent" style="display: none;">
+            <div class="dashboard-grid">
+                <article class="dashboard-card profile-card">
+                    <h2>User Profile</h2>
+                    <div class="profile-summary">
+                        <div class="profile-avatar" id="profileAvatar">U</div>
+                        <div>
+                            <h3 id="profileNameDisplay">User</h3>
+                            <p id="profileEmailDisplay">No email available</p>
+                        </div>
+                    </div>
+                    <dl class="dashboard-details">
+                        <div>
+                            <dt>Current Goal</dt>
+                            <dd id="currentGoal">No goal yet</dd>
+                        </div>
+                        <div>
+                            <dt>Subscription</dt>
+                            <dd id="subscriptionStatusDisplay">No active plan</dd>
+                        </div>
+                    </dl>
+                </article>
+
+                <article class="dashboard-card metric-card">
+                    <span>BMI Progress</span>
+                    <strong id="bmiProgress">--</strong>
+                    <p id="bmiStatusDisplay">Complete an assessment to calculate BMI.</p>
+                </article>
+
+                <article class="dashboard-card metric-card">
+                    <span>Calories Consumed</span>
+                    <strong id="caloriesConsumed">0</strong>
+                    <p id="calorieTargetDisplay">No calorie target yet.</p>
+                </article>
+
+                <article class="dashboard-card metric-card">
+                    <span>Completed Workouts</span>
+                    <strong id="completedWorkouts">0</strong>
+                    <p id="workoutMinutesDisplay">0 total minutes logged.</p>
+                </article>
+            </div>
+
+            <section class="dashboard-card chart-card">
+                <div class="chart-header">
+                    <div>
+                        <h2>Weekly Progress</h2>
+                        <p>Completed workout minutes over the last 7 days.</p>
+                    </div>
+                    <span id="weeklyTotal">0 min</span>
+                </div>
+                <div class="weekly-chart" id="weeklyProgressChart" aria-label="Weekly workout progress chart"></div>
+            </section>
+
+            <section class="dashboard-card history-card">
+                <div class="chart-header">
+                    <div>
+                        <h2>Quick Progress Log</h2>
+                        <p>Add workout and nutrition data to update the dashboard.</p>
+                    </div>
+                </div>
+                <form class="dashboard-log-form" id="dashboardLogForm">
+                    <input type="date" id="dashboardLogDate" required>
+                    <select id="dashboardWorkoutType" required>
+                        <option value="">Workout type</option>
+                        <option value="Strength">Strength</option>
+                        <option value="Cardio">Cardio</option>
+                        <option value="HIIT">HIIT</option>
+                        <option value="Mobility">Mobility</option>
+                        <option value="Restorative">Restorative</option>
+                    </select>
+                    <input type="number" id="dashboardDuration" min="5" max="300" placeholder="Minutes" required>
+                    <input type="number" id="dashboardCaloriesBurned" min="0" max="3000" placeholder="Calories burned">
+                    <input type="number" id="dashboardCaloriesConsumed" min="0" max="10000" placeholder="Calories consumed">
+                    <button type="submit" class="small-action-btn">Save Log</button>
+                </form>
+                <div class="form-error" id="dashboardLogError" style="display: none;"></div>
+            </section>
+
+            <section class="dashboard-card history-card">
+                <div class="chart-header">
+                    <div>
+                        <h2>Recent History</h2>
+                        <p>Your latest saved workout logs.</p>
+                    </div>
+                </div>
+                <div id="recentHistory" class="history-list"></div>
+            </section>
+        </section>
+    </main>
+
+    <script src="../js/api-client.js"></script>
+    <script src="../js/dashboard.js"></script>
+</body>
+</html>

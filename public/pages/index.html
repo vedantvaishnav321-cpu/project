@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gym Homepage</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="assessment.html">Assessment</a>
+        <a href="workout-plans.html">Workout Plans</a>
+        <a href="diet-plans.html">Diet Plans</a>
+        <a href="pricing.html">Pricing</a>
+    </nav>
+
+    <section class="hero" id="home">
+        <h1>Transform Your Body</h1>
+        <button onclick="window.location.href='assessment.html';">Get Started</button>
+    </section>
+
+    <section id="workout" class="workout">
+        <h2>Personal Training Overview</h2>
+        <div class="programs">
+            <div class="program-card">
+                <h3>Assessment First</h3>
+                <p>Enter your fitness goal, activity level, age, height, and weight to create a personal baseline.</p>
+            </div>
+            <div class="program-card">
+                <h3>Workout Match</h3>
+                <p>Get a detailed weekly plan for weight loss, muscle gain, endurance, flexibility, or balanced fitness.</p>
+            </div>
+            <div class="program-card">
+                <h3>Nutrition Support</h3>
+                <p>Build a diet plan around your calorie target, food preference, and daily budget.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="diet" class="diet">
+        <h2>Complete Program Flow</h2>
+        <div class="program-flow" aria-label="Personal program flow">
+            <span class="flow-step active">Assessment</span>
+            <span class="flow-step">Workout Recommendation</span>
+            <span class="flow-step">Diet Plan</span>
+            <span class="flow-step">Complete Program</span>
+        </div>
+        <button type="button" class="program-flow-btn" onclick="completeProgramFlow();">Complete Program Flow</button>
+        <div class="diet-plans">
+            <div class="diet-card">
+                <h4>Start With Assessment</h4>
+                <p>Your goal and activity level drive the recommendation engine.</p>
+            </div>
+            <div class="diet-card">
+                <h4>Review Your Plan</h4>
+                <p>Choose a difficulty level and inspect the full Monday-Sunday workout schedule.</p>
+            </div>
+            <div class="diet-card">
+                <h4>Finish With Diet</h4>
+                <p>Generate a weekly food plan that supports your training target.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery">
+        <h2>Facility Gallery</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1765728617086-5d16a7bac916?auto=format&fit=crop&w=600&h=400&q=80" alt="Weight room with barbell rack and strength equipment" width="300" height="200" loading="lazy" decoding="async">
+                <div class="gallery-overlay">
+                    <h4>State-of-the-art Weight Equipment</h4>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1765728617805-b9f22d64e5b3?auto=format&fit=crop&w=600&h=400&q=80" alt="Modern cardio zone with treadmills and elliptical machines" width="300" height="200" loading="lazy" decoding="async">
+                <div class="gallery-overlay">
+                    <h4>Modern Cardio Machines</h4>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1761035190790-aa1a3472f7fc?auto=format&fit=crop&w=600&h=400&q=80" alt="Peaceful yoga studio with a group class" width="300" height="200" loading="lazy" decoding="async">
+                <div class="gallery-overlay">
+                    <h4>Peaceful Yoga & Meditation Space</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Gym Homepage. All rights reserved.</p>
+        <p>Contact: info@gym.com | Phone: +1-800-GYM-LIFE</p>
+    </footer>                                                                                       
+
+    <button class="back-to-top" type="button" aria-label="Back to top">&uarr;</button>
+
+    <script src="../js/data-loader.js"></script>
+    <script src="../js/api-client.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/ui.js"></script>
+    <script src="../js/assessment.js"></script>
+    <script src="../js/diet.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+{
+  "activityMultipliers": {
+    "sedentary": 1.2,
+    "light": 1.375,
+    "moderate": 1.55,
+    "very-active": 1.725
+  },
+  "bmiRanges": [
+    {
+      "label": "Underweight",
+      "min": 0,
+      "max": 18.5
+    },
+    {
+      "label": "Normal Weight",
+      "min": 18.5,
+      "max": 25
+    },
+    {
+      "label": "Overweight",
+      "min": 25,
+      "max": 30
+    },
+    {
+      "label": "Obese",
+      "min": 30,
+      "max": null
+    }
+  ],
+  "macroDistribution": {
+    "default": {
+      "protein": 30,
+      "carbs": 45,
+      "fat": 25
+    },
+    "muscle-gain": {
+      "protein": 35,
+      "carbs": 45,
+      "fat": 20
+    },
+    "weight-loss": {
+      "protein": 35,
+      "carbs": 40,
+      "fat": 25
+    }
+  },
+  "budgetTiers": {
+    "low": {
+      "min": 0,
+      "max": 500
+    },
+    "medium": {
+      "min": 500,
+      "max": 1000
+    },
+    "high": {
+      "min": 1000,
+      "max": null
+    }
+  }
+}

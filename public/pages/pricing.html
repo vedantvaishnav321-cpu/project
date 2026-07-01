@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="assessment.html">Assessment</a>
+        <a href="workout-plans.html">Workout Plans</a>
+        <a href="diet-plans.html">Diet Plans</a>
+        <a href="pricing.html">Pricing</a>
+    </nav>
+    <div class="pricing-status" id="pricingStatus" role="status" aria-live="polite" style="display: none;"></div>
+
+    <section id="pricing" class="pricing">
+        <h2>Our Pricing Plans</h2>
+        <div class="pricing-cards">
+            <div class="pricing-card">
+                <div class="pricing-header">
+                    <h3>Basic</h3>
+                    <div class="price">$29<span>/month</span></div>
+                </div>
+                <ul class="pricing-features">
+                    <li>Gym Access</li>
+                    <li>Basic Equipment</li>
+                    <li>Open Hours</li>
+                    <li>No Personal Trainer</li>
+                    <li>No Nutrition Plan</li>
+                </ul>
+                <button class="pricing-btn" data-plan-name="Basic">Start 7-Day Trial</button>
+            </div>
+            <div class="pricing-card featured">
+                <div class="featured-badge">Popular</div>
+                <div class="pricing-header">
+                    <h3>Premium</h3>
+                    <div class="price">$59<span>/month</span></div>
+                </div>
+                <ul class="pricing-features">
+                    <li>Gym Access</li>
+                    <li>All Equipment</li>
+                    <li>24/7 Access</li>
+                    <li>Personal Trainer</li>
+                    <li>Nutrition Plan</li>
+                </ul>
+                <button class="pricing-btn" data-plan-name="Premium">Start 7-Day Trial</button>
+            </div>
+            <div class="pricing-card">
+                <div class="pricing-header">
+                    <h3>Elite</h3>
+                    <div class="price">$99<span>/month</span></div>
+                </div>
+                <ul class="pricing-features">
+                    <li>Gym Access</li>
+                    <li>All Equipment</li>
+                    <li>24/7 Access</li>
+                    <li>Personal Trainer</li>
+                    <li>Nutrition + Supplement Plan</li>
+                </ul>
+                <button class="pricing-btn" data-plan-name="Elite">Start 7-Day Trial</button>
+            </div>
+        </div>
+        <div class="subscription-panel">
+            <h3>Subscription Management</h3>
+            <p id="subscriptionStatus">Sign in from the assessment page, then choose a plan to start checkout.</p>
+            <div id="subscriptionActions"></div>
+            <button type="button" class="reset-btn" onclick="window.location.href='assessment.html';">Login or Sign Up</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Gym Homepage. All rights reserved.</p>
+        <p>Contact: info@gym.com | Phone: +1-800-GYM-LIFE</p>
+    </footer>
+
+    <script src="../js/api-client.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/ui.js"></script>
+    <script src="../js/assessment.js"></script>
+    <script src="../js/diet.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>

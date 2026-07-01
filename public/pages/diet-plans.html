@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diet Plans</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="assessment.html">Assessment</a>
+        <a href="workout-plans.html">Workout Plans</a>
+        <a href="diet-plans.html">Diet Plans</a>
+        <a href="pricing.html">Pricing</a>
+    </nav>
+    <div class="app-status" id="appDataStatus" role="status" aria-live="polite" style="display: none;"></div>
+    <div class="app-error" id="appDataError" role="alert" style="display: none;"></div>
+
+    <section id="diet-plan" class="diet-plan">
+        <h2>Personalized Diet Plan</h2>
+        <div class="diet-plan-container">
+            <div class="program-flow" aria-label="Personal program flow">
+                <span class="flow-step complete">Assessment</span>
+                <span class="flow-step complete">Workout Recommendation</span>
+                <span class="flow-step active">Diet Plan</span>
+                <span class="flow-step">Complete Program</span>
+            </div>
+
+            <div class="diet-type-selection">
+                <h3>Select Your Diet Type & Budget</h3>
+                
+                <div class="budget-input-section">
+                    <label for="dailyBudget">Daily Budget for Diet (in currency)</label>
+                    <div class="budget-input-wrapper">
+                        <input type="number" id="dailyBudget" name="dailyBudget" min="100" max="10000" step="50" placeholder="Enter your daily budget" required>
+                        <span class="budget-help">per day</span>
+                    </div>
+                    <p class="budget-note">Tip: Complete the assessment first so this plan can use your calorie target.</p>
+                </div>
+
+                <div class="diet-options">
+                    <div class="diet-option">
+                        <input type="radio" id="veg" name="dietType" value="vegetarian" required>
+                        <label for="veg">
+                            <span class="option-icon">V</span>
+                            <span class="option-title">Vegetarian</span>
+                            <span class="option-desc">Plant-based diet with dairy and eggs</span>
+                        </label>
+                    </div>
+                    <div class="diet-option">
+                        <input type="radio" id="nonveg" name="dietType" value="non-vegetarian" required>
+                        <label for="nonveg">
+                            <span class="option-icon">N</span>
+                            <span class="option-title">Non-Vegetarian</span>
+                            <span class="option-desc">Includes chicken, fish, and meat</span>
+                        </label>
+                    </div>
+                    <div class="diet-option">
+                        <input type="radio" id="vegan" name="dietType" value="vegan" required>
+                        <label for="vegan">
+                            <span class="option-icon">P</span>
+                            <span class="option-title">Vegan</span>
+                            <span class="option-desc">100% plant-based, no animal products</span>
+                        </label>
+                    </div>
+                </div>
+                <div class="form-error" id="dietError" style="display: none;"></div>
+                <div class="inline-status" id="dietStatus" role="status" aria-live="polite" style="display: none;"></div>
+                <button type="button" class="diet-submit-btn" onclick="generateDietPlan();">Generate My Diet Plan</button>
+                <button type="button" class="reset-btn page-secondary-btn" onclick="showAssessmentSection();">Back to Assessment</button>
+            </div>
+            
+            <div class="diet-result" id="dietResult" style="display: none;">
+                <h3>Your 7-Day Personalized Diet Plan</h3>
+                <div class="diet-summary">
+                    <div class="summary-card">
+                        <h4>Daily Budget</h4>
+                        <p id="budgetDisplay"></p>
+                    </div>
+                    <div class="summary-card">
+                        <h4>Daily Intake</h4>
+                        <p id="dietCalories"></p>
+                    </div>
+                    <div class="summary-card">
+                        <h4>Protein Target</h4>
+                        <p id="proteinTarget"></p>
+                    </div>
+                    <div class="summary-card">
+                        <h4>Cost per Meal</h4>
+                        <p id="costPerMeal"></p>
+                    </div>
+                </div>
+
+                <div class="weekly-plan" id="weeklyPlan"></div>
+
+                <div class="tips-section">
+                    <h4>Budget & Nutrition Tips</h4>
+                    <ul id="dietTips"></ul>
+                </div>
+
+                <button class="reset-btn" onclick="resetDietPlan();">Choose Different Diet Type</button>
+                <button class="reset-btn print-btn" onclick="window.print();">Print Plan</button>
+                <button class="reset-btn print-btn" onclick="shareCurrentProgram('diet');">Share Plan</button>
+                <button type="button" class="diet-submit-btn complete-program-cta" id="completeProgramCta" onclick="completeProgramFlow();" style="display: none;">Complete Program</button>
+                <button type="button" class="reset-btn page-secondary-btn" onclick="showAssessmentSection();">Back to Assessment</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="complete-program" class="complete-program" style="display: none;">
+        <h2>Complete Personal Program</h2>
+        <div class="complete-program-container">
+            <div class="program-flow" aria-label="Personal program flow">
+                <span class="flow-step complete">Assessment</span>
+                <span class="flow-step complete">Workout Recommendation</span>
+                <span class="flow-step complete">Diet Plan</span>
+                <span class="flow-step active">Complete Program</span>
+            </div>
+            <div class="complete-grid">
+                <div class="result-card complete-success-card">
+                    <h4>Success</h4>
+                    <p id="completeProgramSuccess">Program completed successfully.</p>
+                    <p id="completeProgramStatus" class="inline-status" role="status" aria-live="polite" style="display: none;"></p>
+                </div>
+                <div class="result-card">
+                    <h4>Training Plan</h4>
+                    <p id="completeWorkoutSummary"></p>
+                </div>
+                <div class="result-card">
+                    <h4>Nutrition Plan</h4>
+                    <p id="completeDietSummary"></p>
+                </div>
+                <div class="result-card">
+                    <h4>Next Step</h4>
+                    <p>Follow the weekly plan, log completed sessions, and revisit your assessment after 4 weeks.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Gym Homepage. All rights reserved.</p>
+        <p>Contact: info@gym.com | Phone: +1-800-GYM-LIFE</p>
+    </footer>
+
+    <script src="../js/data-loader.js"></script>
+    <script src="../js/api-client.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/ui.js"></script>
+    <script src="../js/assessment.js"></script>
+    <script src="../js/diet.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>

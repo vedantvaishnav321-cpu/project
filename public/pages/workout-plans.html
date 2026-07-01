@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workout Plans</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="assessment.html">Assessment</a>
+        <a href="workout-plans.html">Workout Plans</a>
+        <a href="diet-plans.html">Diet Plans</a>
+        <a href="pricing.html">Pricing</a>
+    </nav>
+    <div class="app-status" id="appDataStatus" role="status" aria-live="polite" style="display: none;"></div>
+    <div class="app-error" id="appDataError" role="alert" style="display: none;"></div>
+
+    <section id="workout-plan" class="workout-plan">
+        <h2>Interactive Personalized Workout Plan</h2>
+        <p id="workoutPlanIntro">Built from your latest assessment goal and current activity level.</p>
+        <div class="workout-plan-container">
+            <div class="program-flow" aria-label="Personal program flow">
+                <span class="flow-step complete">Assessment</span>
+                <span class="flow-step active">Workout Recommendation</span>
+                <span class="flow-step">Diet Plan</span>
+                <span class="flow-step">Complete Program</span>
+            </div>
+
+            <div class="workout-summary">
+                <div class="summary-card">
+                    <h4>Goal Focus</h4>
+                    <p id="workoutGoalFocus"></p>
+                </div>
+                <div class="summary-card">
+                    <h4>Activity Match</h4>
+                    <p id="workoutActivityMatch"></p>
+                </div>
+                <div class="summary-card">
+                    <h4>Weekly Load</h4>
+                    <p id="workoutWeeklyLoad"></p>
+                </div>
+            </div>
+
+            <div class="difficulty-panel">
+                <h3>Difficulty Level</h3>
+                <div class="difficulty-options" role="radiogroup" aria-label="Workout difficulty">
+                    <label>
+                        <input type="radio" name="workoutDifficulty" value="beginner" checked>
+                        <span>Beginner</span>
+                    </label>
+                    <label>
+                        <input type="radio" name="workoutDifficulty" value="intermediate">
+                        <span>Intermediate</span>
+                    </label>
+                    <label>
+                        <input type="radio" name="workoutDifficulty" value="advanced">
+                        <span>Advanced</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="weekly-workout" id="weeklyWorkoutPlan"></div>
+
+            <div class="tips-section">
+                <h4>Workout Notes</h4>
+                <ul id="workoutTips"></ul>
+            </div>
+
+            <button class="reset-btn" onclick="showAssessmentSection();">Update Assessment</button>
+            <button class="reset-btn print-btn" onclick="window.print();">Print Plan</button>
+            <button class="reset-btn print-btn" onclick="shareCurrentProgram('workout');">Share Plan</button>
+            <button class="proceed-btn" onclick="showDietPlanForm();">Next: Create Diet Plan</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Gym Homepage. All rights reserved.</p>
+        <p>Contact: info@gym.com | Phone: +1-800-GYM-LIFE</p>
+    </footer>
+
+    <script src="../js/data-loader.js"></script>
+    <script src="../js/api-client.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/ui.js"></script>
+    <script src="../js/assessment.js"></script>
+    <script src="../js/diet.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>

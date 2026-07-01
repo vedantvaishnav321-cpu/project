@@ -1,0 +1,1349 @@
+{
+  "vegetarian": {
+    "low": {
+      "Monday": {
+        "breakfast": [
+          "Rice with dal",
+          "Boiled vegetables"
+        ],
+        "lunch": [
+          "Chole curry",
+          "Rice",
+          "Roti"
+        ],
+        "dinner": [
+          "Vegetable soup",
+          "Roti",
+          "Pickle"
+        ],
+        "snacks": [
+          "Banana",
+          "Tea"
+        ]
+      },
+      "Tuesday": {
+        "breakfast": [
+          "Jaggery roti",
+          "Milk"
+        ],
+        "lunch": [
+          "Moong dal",
+          "Rice",
+          "Spinach curry"
+        ],
+        "dinner": [
+          "Besan curry",
+          "Roti",
+          "Vegetables"
+        ],
+        "snacks": [
+          "Peanuts",
+          "Jaggery"
+        ]
+      },
+      "Wednesday": {
+        "breakfast": [
+          "Oatmeal",
+          "Jaggery"
+        ],
+        "lunch": [
+          "Rajma",
+          "Rice",
+          "Salad"
+        ],
+        "dinner": [
+          "Vegetable dal",
+          "Roti",
+          "Cucumber"
+        ],
+        "snacks": [
+          "Groundnuts",
+          "Jaggery water"
+        ]
+      },
+      "Thursday": {
+        "breakfast": [
+          "Semolina upma",
+          "Vegetables"
+        ],
+        "lunch": [
+          "Peas curry",
+          "Rice",
+          "Roti"
+        ],
+        "dinner": [
+          "Lentil soup",
+          "Roti",
+          "Vegetables"
+        ],
+        "snacks": [
+          "Banana",
+          "Black tea"
+        ]
+      },
+      "Friday": {
+        "breakfast": [
+          "Buckwheat pancakes",
+          "Honey"
+        ],
+        "lunch": [
+          "Chana dal",
+          "Rice",
+          "Greens"
+        ],
+        "dinner": [
+          "Mixed vegetable curry",
+          "Roti"
+        ],
+        "snacks": [
+          "Puffed rice",
+          "Jaggery"
+        ]
+      },
+      "Saturday": {
+        "breakfast": [
+          "Rice flour porridge",
+          "Salt"
+        ],
+        "lunch": [
+          "Lobia curry",
+          "Rice",
+          "Pickle"
+        ],
+        "dinner": [
+          "Root vegetable curry",
+          "Roti"
+        ],
+        "snacks": [
+          "Roasted groundnuts"
+        ]
+      },
+      "Sunday": {
+        "breakfast": [
+          "Thick dal porridge",
+          "Roti"
+        ],
+        "lunch": [
+          "Mixed dal",
+          "Rice",
+          "Vegetables"
+        ],
+        "dinner": [
+          "Vegetable stew",
+          "Roti"
+        ],
+        "snacks": [
+          "Seasonal fruit"
+        ]
+      }
+    },
+    "medium": {
+      "Monday": {
+        "breakfast": [
+          "Vegetable omelette",
+          "Whole wheat toast",
+          "Milk"
+        ],
+        "lunch": [
+          "Paneer curry",
+          "Brown rice",
+          "Salad"
+        ],
+        "dinner": [
+          "Lentil soup",
+          "Roti",
+          "Vegetables"
+        ],
+        "snacks": [
+          "Apple",
+          "Yogurt"
+        ]
+      },
+      "Tuesday": {
+        "breakfast": [
+          "Idli",
+          "Sambar",
+          "Chutney"
+        ],
+        "lunch": [
+          "Chana masala",
+          "Rice",
+          "Roti"
+        ],
+        "dinner": [
+          "Tofu stir-fry",
+          "Brown rice"
+        ],
+        "snacks": [
+          "Banana",
+          "Cheese"
+        ]
+      },
+      "Wednesday": {
+        "breakfast": [
+          "Vegetable paratha",
+          "Yogurt"
+        ],
+        "lunch": [
+          "Dal makhani",
+          "Roti",
+          "Vegetables"
+        ],
+        "dinner": [
+          "Vegetable khichdi",
+          "Yogurt"
+        ],
+        "snacks": [
+          "Almonds",
+          "Orange"
+        ]
+      },
+      "Thursday": {
+        "breakfast": [
+          "Scrambled eggs",
+          "Toast",
+          "Tomato"
+        ],
+        "lunch": [
+          "Rajma",
+          "Brown rice",
+          "Salad"
+        ],
+        "dinner": [
+          "Spinach paneer",
+          "Roti"
+        ],
+        "snacks": [
+          "Greek yogurt",
+          "Berries"
+        ]
+      },
+      "Friday": {
+        "breakfast": [
+          "Oats with berries",
+          "Milk"
+        ],
+        "lunch": [
+          "Chickpea curry",
+          "Rice",
+          "Vegetables"
+        ],
+        "dinner": [
+          "Vegetable soup",
+          "Bread"
+        ],
+        "snacks": [
+          "Apple with almond butter"
+        ]
+      },
+      "Saturday": {
+        "breakfast": [
+          "Vegetable dosa",
+          "Chutney"
+        ],
+        "lunch": [
+          "Tofu curry",
+          "Rice",
+          "Greens"
+        ],
+        "dinner": [
+          "Mixed vegetable curry",
+          "Roti"
+        ],
+        "snacks": [
+          "Nuts mix"
+        ]
+      },
+      "Sunday": {
+        "breakfast": [
+          "Paneer bhurji",
+          "Roti",
+          "Tea"
+        ],
+        "lunch": [
+          "Dal with vegetables",
+          "Rice",
+          "Salad"
+        ],
+        "dinner": [
+          "Vegetable pulao",
+          "Yogurt"
+        ],
+        "snacks": [
+          "Seasonal fruit",
+          "Cheese"
+        ]
+      }
+    },
+    "high": {
+      "Monday": {
+        "breakfast": [
+          "Oatmeal with berries",
+          "Greek yogurt",
+          "Honey",
+          "Almonds"
+        ],
+        "lunch": [
+          "Paneer Tikka",
+          "Brown rice",
+          "Mixed vegetable curry",
+          "Whole wheat bread"
+        ],
+        "dinner": [
+          "Lentil soup",
+          "Quinoa",
+          "Roasted broccoli",
+          "Salad"
+        ],
+        "snacks": [
+          "Apple with almond butter",
+          "Cottage cheese"
+        ]
+      },
+      "Tuesday": {
+        "breakfast": [
+          "Whole wheat toast",
+          "Scrambled eggs",
+          "Tomato",
+          "Cheese"
+        ],
+        "lunch": [
+          "Chickpea salad",
+          "Feta cheese",
+          "Whole grain pita",
+          "Vegetables"
+        ],
+        "dinner": [
+          "Vegetable stir-fry",
+          "Tofu",
+          "Brown rice",
+          "Sesame oil"
+        ],
+        "snacks": [
+          "Greek yogurt with granola",
+          "Banana"
+        ]
+      },
+      "Wednesday": {
+        "breakfast": [
+          "Smoothie bowl",
+          "Banana",
+          "Berries",
+          "Granola",
+          "Coconut milk"
+        ],
+        "lunch": [
+          "Vegetable pulao",
+          "Paneer",
+          "Cucumber yogurt",
+          "Pickles"
+        ],
+        "dinner": [
+          "Mushroom risotto",
+          "Parmesan cheese",
+          "Green salad"
+        ],
+        "snacks": [
+          "Nuts mix",
+          "Orange"
+        ]
+      },
+      "Thursday": {
+        "breakfast": [
+          "Idli with sambar",
+          "Coconut chutney",
+          "Egg omelet"
+        ],
+        "lunch": [
+          "Dal makhani",
+          "Garlic naan",
+          "Paneer butter masala",
+          "Rice"
+        ],
+        "dinner": [
+          "Bean chili",
+          "Whole wheat bread",
+          "Vegetable medley"
+        ],
+        "snacks": [
+          "Cheese and crackers",
+          "Berries"
+        ]
+      },
+      "Friday": {
+        "breakfast": [
+          "Vegetable paratha",
+          "Curd",
+          "Pickle"
+        ],
+        "lunch": [
+          "Chickpea curry",
+          "Basmati rice",
+          "Spinach salad",
+          "Yogurt"
+        ],
+        "dinner": [
+          "Vegetable soup",
+          "Whole grain pasta",
+          "Light olive oil dressing"
+        ],
+        "snacks": [
+          "Protein bar",
+          "Apple"
+        ]
+      },
+      "Saturday": {
+        "breakfast": [
+          "Upma",
+          "Vegetables",
+          "Egg on side",
+          "Tea with milk"
+        ],
+        "lunch": [
+          "Momos (vegetable)",
+          "Tomato chutney",
+          "Vegetable soup"
+        ],
+        "dinner": [
+          "Tofu steak",
+          "Sweet potato",
+          "Steamed vegetables"
+        ],
+        "snacks": [
+          "Nuts",
+          "Yogurt"
+        ]
+      },
+      "Sunday": {
+        "breakfast": [
+          "Pancakes",
+          "Berries",
+          "Honey",
+          "Low-fat milk"
+        ],
+        "lunch": [
+          "Vegetable biryani",
+          "Raita",
+          "Salad"
+        ],
+        "dinner": [
+          "Vegetable gratin",
+          "Whole grain bread",
+          "Mixed greens"
+        ],
+        "snacks": [
+          "Dark chocolate",
+          "Almonds"
+        ]
+      }
+    }
+  },
+  "non-vegetarian": {
+    "low": {
+      "Monday": {
+        "breakfast": [
+          "Boiled eggs",
+          "Rice"
+        ],
+        "lunch": [
+          "Chicken with rice",
+          "Dal"
+        ],
+        "dinner": [
+          "Fish curry",
+          "Rice"
+        ],
+        "snacks": [
+          "Banana"
+        ]
+      },
+      "Tuesday": {
+        "breakfast": [
+          "Egg curry",
+          "Roti"
+        ],
+        "lunch": [
+          "Chicken rice",
+          "Vegetables"
+        ],
+        "dinner": [
+          "Lentil soup",
+          "Roti"
+        ],
+        "snacks": [
+          "Tea"
+        ]
+      },
+      "Wednesday": {
+        "breakfast": [
+          "Rice with egg"
+        ],
+        "lunch": [
+          "Fish and rice",
+          "Vegetables"
+        ],
+        "dinner": [
+          "Chicken curry",
+          "Roti"
+        ],
+        "snacks": [
+          "Banana"
+        ]
+      },
+      "Thursday": {
+        "breakfast": [
+          "Boiled eggs",
+          "Roti"
+        ],
+        "lunch": [
+          "Mutton curry",
+          "Rice"
+        ],
+        "dinner": [
+          "Fish",
+          "Rice"
+        ],
+        "snacks": [
+          "Tea with jaggery"
+        ]
+      },
+      "Friday": {
+        "breakfast": [
+          "Egg fried rice"
+        ],
+        "lunch": [
+          "Chicken",
+          "Dal rice"
+        ],
+        "dinner": [
+          "Lentil curry",
+          "Roti"
+        ],
+        "snacks": [
+          "Banana"
+        ]
+      },
+      "Saturday": {
+        "breakfast": [
+          "Omelette",
+          "Roti"
+        ],
+        "lunch": [
+          "Fish curry",
+          "Rice"
+        ],
+        "dinner": [
+          "Chicken rice",
+          "Salad"
+        ],
+        "snacks": [
+          "Puffed rice"
+        ]
+      },
+      "Sunday": {
+        "breakfast": [
+          "Egg curry",
+          "Roti"
+        ],
+        "lunch": [
+          "Biryani light",
+          "Salad"
+        ],
+        "dinner": [
+          "Dal with vegetables",
+          "Roti"
+        ],
+        "snacks": [
+          "Banana"
+        ]
+      }
+    },
+    "medium": {
+      "Monday": {
+        "breakfast": [
+          "Chicken omelette",
+          "Whole wheat toast",
+          "Orange juice"
+        ],
+        "lunch": [
+          "Grilled chicken breast",
+          "Brown rice",
+          "Steamed broccoli",
+          "Salad"
+        ],
+        "dinner": [
+          "Fish curry",
+          "Basmati rice",
+          "Vegetables"
+        ],
+        "snacks": [
+          "Protein shake",
+          "Apple"
+        ]
+      },
+      "Tuesday": {
+        "breakfast": [
+          "Egg white scramble",
+          "Bacon",
+          "Whole grain toast",
+          "Berries"
+        ],
+        "lunch": [
+          "Chicken tikka",
+          "Quinoa",
+          "Chickpea curry",
+          "Yogurt"
+        ],
+        "dinner": [
+          "Lean beef steak",
+          "Sweet potato",
+          "Green beans"
+        ],
+        "snacks": [
+          "Greek yogurt",
+          "Almonds"
+        ]
+      },
+      "Wednesday": {
+        "breakfast": [
+          "Protein pancakes",
+          "Chicken sausage",
+          "Maple syrup"
+        ],
+        "lunch": [
+          "Tandoori chicken",
+          "Whole wheat roti",
+          "Vegetable curry"
+        ],
+        "dinner": [
+          "Salmon fillet",
+          "Asparagus",
+          "Brown rice"
+        ],
+        "snacks": [
+          "Protein bar",
+          "Banana"
+        ]
+      },
+      "Thursday": {
+        "breakfast": [
+          "Chicken salad wrap",
+          "Whole wheat tortilla",
+          "Cheese"
+        ],
+        "lunch": [
+          "Mutton curry",
+          "Basmati rice",
+          "Salad",
+          "Yogurt"
+        ],
+        "dinner": [
+          "Grilled fish",
+          "Roasted vegetables",
+          "Lemon rice"
+        ],
+        "snacks": [
+          "Hard-boiled eggs",
+          "Orange"
+        ]
+      },
+      "Friday": {
+        "breakfast": [
+          "Omelet with ham",
+          "Whole grain toast",
+          "Vegetables"
+        ],
+        "lunch": [
+          "Chicken biryani",
+          "Raita",
+          "Mixed salad"
+        ],
+        "dinner": [
+          "Prawn curry",
+          "Brown rice",
+          "Broccoli"
+        ],
+        "snacks": [
+          "Nuts and dried fruits",
+          "Yogurt"
+        ]
+      },
+      "Saturday": {
+        "breakfast": [
+          "Chicken and vegetables stir-fry",
+          "Brown rice"
+        ],
+        "lunch": [
+          "Tandoori fish",
+          "Whole wheat naan",
+          "Cucumber salad"
+        ],
+        "dinner": [
+          "Lean ground meat tacos",
+          "Salsa",
+          "Vegetables"
+        ],
+        "snacks": [
+          "Protein shake",
+          "Apple with almond butter"
+        ]
+      },
+      "Sunday": {
+        "breakfast": [
+          "Eggs Benedict",
+          "Whole wheat English muffin",
+          "Bacon"
+        ],
+        "lunch": [
+          "Chicken butter masala",
+          "Basmati rice",
+          "Salad"
+        ],
+        "dinner": [
+          "Baked salmon",
+          "Sweet potato",
+          "Mixed vegetables"
+        ],
+        "snacks": [
+          "Dark chocolate",
+          "Nuts"
+        ]
+      }
+    },
+    "high": {
+      "Monday": {
+        "breakfast": [
+          "Chicken omelette",
+          "Whole wheat toast",
+          "Orange juice",
+          "Bacon"
+        ],
+        "lunch": [
+          "Grilled chicken breast",
+          "Brown rice",
+          "Steamed broccoli",
+          "Caesar salad"
+        ],
+        "dinner": [
+          "Fish curry",
+          "Basmati rice",
+          "Vegetables",
+          "Salad"
+        ],
+        "snacks": [
+          "Premium protein shake",
+          "Apple",
+          "Almonds"
+        ]
+      },
+      "Tuesday": {
+        "breakfast": [
+          "Egg white scramble",
+          "Premium bacon",
+          "Whole grain toast",
+          "Berries"
+        ],
+        "lunch": [
+          "Chicken tikka",
+          "Quinoa",
+          "Chickpea curry",
+          "Greek yogurt"
+        ],
+        "dinner": [
+          "Lean beef steak",
+          "Sweet potato",
+          "Asparagus",
+          "Wine"
+        ],
+        "snacks": [
+          "Greek yogurt with granola",
+          "Premium nuts"
+        ]
+      },
+      "Wednesday": {
+        "breakfast": [
+          "Protein pancakes",
+          "Chicken sausage",
+          "Maple syrup",
+          "Milk"
+        ],
+        "lunch": [
+          "Tandoori chicken",
+          "Whole wheat roti",
+          "Dal makhani",
+          "Salad"
+        ],
+        "dinner": [
+          "Salmon fillet",
+          "Roasted vegetables",
+          "Brown rice",
+          "Olive oil"
+        ],
+        "snacks": [
+          "Premium protein bar",
+          "Banana"
+        ]
+      },
+      "Thursday": {
+        "breakfast": [
+          "Chicken salad wrap",
+          "Premium cheese",
+          "Vegetables"
+        ],
+        "lunch": [
+          "Mutton curry",
+          "Basmati rice",
+          "Raita",
+          "Salad"
+        ],
+        "dinner": [
+          "Grilled fish",
+          "Sweet potato",
+          "Mixed vegetables"
+        ],
+        "snacks": [
+          "Hard-boiled eggs",
+          "Premium orange"
+        ]
+      },
+      "Friday": {
+        "breakfast": [
+          "Premium bacon omelet",
+          "Whole grain toast",
+          "Cheese"
+        ],
+        "lunch": [
+          "Chicken biryani premium",
+          "Raita",
+          "Salad",
+          "Pickle"
+        ],
+        "dinner": [
+          "Prawn curry",
+          "Brown rice",
+          "Broccoli",
+          "Olive oil"
+        ],
+        "snacks": [
+          "Mixed nuts",
+          "Premium yogurt"
+        ]
+      },
+      "Saturday": {
+        "breakfast": [
+          "Chicken stir-fry",
+          "Premium brown rice",
+          "Sesame oil"
+        ],
+        "lunch": [
+          "Tandoori fish",
+          "Naan",
+          "Cucumber salad",
+          "Yogurt"
+        ],
+        "dinner": [
+          "Premium beef tacos",
+          "Salsa",
+          "Avocado",
+          "Vegetables"
+        ],
+        "snacks": [
+          "Premium protein shake",
+          "Apple butter"
+        ]
+      },
+      "Sunday": {
+        "breakfast": [
+          "Eggs Benedict",
+          "Premium English muffin",
+          "Bacon",
+          "Hollandaise"
+        ],
+        "lunch": [
+          "Chicken butter masala",
+          "Basmati rice",
+          "Naan",
+          "Salad"
+        ],
+        "dinner": [
+          "Baked salmon",
+          "Sweet potato",
+          "Mixed vegetables",
+          "Lemon butter"
+        ],
+        "snacks": [
+          "Dark chocolate",
+          "Premium almonds"
+        ]
+      }
+    }
+  },
+  "vegan": {
+    "low": {
+      "Monday": {
+        "breakfast": [
+          "Rice porridge",
+          "Jaggery"
+        ],
+        "lunch": [
+          "Chickpea curry",
+          "Rice"
+        ],
+        "dinner": [
+          "Lentil soup",
+          "Roti"
+        ],
+        "snacks": [
+          "Banana"
+        ]
+      },
+      "Tuesday": {
+        "breakfast": [
+          "Oatmeal",
+          "Jaggery"
+        ],
+        "lunch": [
+          "Bean curry",
+          "Rice"
+        ],
+        "dinner": [
+          "Vegetable dal",
+          "Roti"
+        ],
+        "snacks": [
+          "Puffed rice"
+        ]
+      },
+      "Wednesday": {
+        "breakfast": [
+          "Rice dal",
+          "Vegetables"
+        ],
+        "lunch": [
+          "Chickpea rice",
+          "Vegetables"
+        ],
+        "dinner": [
+          "Lentil curry",
+          "Roti"
+        ],
+        "snacks": [
+          "Banana"
+        ]
+      },
+      "Thursday": {
+        "breakfast": [
+          "Millet porridge"
+        ],
+        "lunch": [
+          "Bean curry",
+          "Rice"
+        ],
+        "dinner": [
+          "Mixed vegetables",
+          "Roti"
+        ],
+        "snacks": [
+          "Jaggery tea"
+        ]
+      },
+      "Friday": {
+        "breakfast": [
+          "Rice with oil",
+          "Salt"
+        ],
+        "lunch": [
+          "Chickpea dal",
+          "Rice"
+        ],
+        "dinner": [
+          "Vegetable soup",
+          "Roti"
+        ],
+        "snacks": [
+          "Banana"
+        ]
+      },
+      "Saturday": {
+        "breakfast": [
+          "Oatmeal",
+          "Vegetables"
+        ],
+        "lunch": [
+          "Lentil rice",
+          "Vegetables"
+        ],
+        "dinner": [
+          "Bean curry",
+          "Roti"
+        ],
+        "snacks": [
+          "Peanuts"
+        ]
+      },
+      "Sunday": {
+        "breakfast": [
+          "Rice porridge",
+          "Jaggery"
+        ],
+        "lunch": [
+          "Mixed dal",
+          "Rice"
+        ],
+        "dinner": [
+          "Vegetable curry",
+          "Roti"
+        ],
+        "snacks": [
+          "Banana"
+        ]
+      }
+    },
+    "medium": {
+      "Monday": {
+        "breakfast": [
+          "Oatmeal with chia seeds",
+          "Banana",
+          "Almond milk",
+          "Berries"
+        ],
+        "lunch": [
+          "Chickpea curry",
+          "Brown rice",
+          "Vegetable medley",
+          "Tahini dressing"
+        ],
+        "dinner": [
+          "Lentil pasta",
+          "Marinara sauce",
+          "Garlic bread",
+          "Salad"
+        ],
+        "snacks": [
+          "Protein shake (vegan)",
+          "Apple"
+        ]
+      },
+      "Tuesday": {
+        "breakfast": [
+          "Tofu scramble",
+          "Whole grain toast",
+          "Tomato",
+          "Spinach"
+        ],
+        "lunch": [
+          "Buddha bowl",
+          "Quinoa",
+          "Chickpeas",
+          "Tahini dressing"
+        ],
+        "dinner": [
+          "Black bean chili",
+          "Brown rice",
+          "Cornbread"
+        ],
+        "snacks": [
+          "Nuts mix",
+          "Banana"
+        ]
+      },
+      "Wednesday": {
+        "breakfast": [
+          "Smoothie bowl",
+          "Coconut milk",
+          "Granola",
+          "Berries"
+        ],
+        "lunch": [
+          "Falafel wrap",
+          "Hummus",
+          "Vegetables",
+          "Whole wheat pita"
+        ],
+        "dinner": [
+          "Vegetable stir-fry",
+          "Tofu",
+          "Brown rice",
+          "Sesame oil"
+        ],
+        "snacks": [
+          "Energy balls",
+          "Orange"
+        ]
+      },
+      "Thursday": {
+        "breakfast": [
+          "Chia pudding",
+          "Almond milk",
+          "Berries",
+          "Nuts"
+        ],
+        "lunch": [
+          "Lentil soup",
+          "Whole grain bread",
+          "Green salad",
+          "Flax seeds"
+        ],
+        "dinner": [
+          "Mushroom risotto (vegan)",
+          "Nutritional yeast",
+          "Vegetables"
+        ],
+        "snacks": [
+          "Roasted chickpeas",
+          "Berries"
+        ]
+      },
+      "Friday": {
+        "breakfast": [
+          "Whole grain pancakes",
+          "Maple syrup",
+          "Banana",
+          "Nuts"
+        ],
+        "lunch": [
+          "Tempeh burger",
+          "Whole wheat bun",
+          "Lettuce",
+          "Tomato"
+        ],
+        "dinner": [
+          "Vegetable curry",
+          "Coconut milk",
+          "Basmati rice"
+        ],
+        "snacks": [
+          "Protein shake",
+          "Apple"
+        ]
+      },
+      "Saturday": {
+        "breakfast": [
+          "Tofu and vegetable hash",
+          "Whole grain toast",
+          "Turmeric"
+        ],
+        "lunch": [
+          "Quinoa tabbouleh",
+          "Chickpeas",
+          "Vegetables",
+          "Lemon dressing"
+        ],
+        "dinner": [
+          "Bean and vegetable tacos",
+          "Salsa",
+          "Avocado"
+        ],
+        "snacks": [
+          "Nuts",
+          "Dark chocolate"
+        ]
+      },
+      "Sunday": {
+        "breakfast": [
+          "Overnight oats",
+          "Almond butter",
+          "Chia seeds",
+          "Berries"
+        ],
+        "lunch": [
+          "Vegan Buddha bowl",
+          "Mixed vegetables",
+          "Tahini sauce"
+        ],
+        "dinner": [
+          "Lentil bolognese",
+          "Whole wheat pasta",
+          "Salad"
+        ],
+        "snacks": [
+          "Energy bars",
+          "Almonds"
+        ]
+      }
+    },
+    "high": {
+      "Monday": {
+        "breakfast": [
+          "Oatmeal with chia seeds",
+          "Banana",
+          "Premium almond milk",
+          "Berries",
+          "Granola"
+        ],
+        "lunch": [
+          "Chickpea curry",
+          "Brown rice",
+          "Mixed vegetable medley",
+          "Premium tahini",
+          "Salad"
+        ],
+        "dinner": [
+          "Lentil pasta",
+          "Marinara sauce",
+          "Garlic bread",
+          "Mixed greens",
+          "Olive oil"
+        ],
+        "snacks": [
+          "Premium protein shake",
+          "Apple",
+          "Almonds"
+        ]
+      },
+      "Tuesday": {
+        "breakfast": [
+          "Tofu scramble",
+          "Whole grain toast",
+          "Avocado",
+          "Tomato",
+          "Spinach"
+        ],
+        "lunch": [
+          "Premium Buddha bowl",
+          "Quinoa",
+          "Chickpeas",
+          "Premium tahini",
+          "Vegetables"
+        ],
+        "dinner": [
+          "Black bean chili",
+          "Brown rice",
+          "Cornbread",
+          "Salad"
+        ],
+        "snacks": [
+          "Premium nuts mix",
+          "Banana"
+        ]
+      },
+      "Wednesday": {
+        "breakfast": [
+          "Premium smoothie bowl",
+          "Coconut milk",
+          "Premium granola",
+          "Berries",
+          "Nuts"
+        ],
+        "lunch": [
+          "Falafel wrap",
+          "Hummus",
+          "Mixed vegetables",
+          "Whole wheat pita",
+          "Tahini"
+        ],
+        "dinner": [
+          "Vegetable stir-fry",
+          "Tofu",
+          "Brown rice",
+          "Premium sesame oil"
+        ],
+        "snacks": [
+          "Premium energy balls",
+          "Orange"
+        ]
+      },
+      "Thursday": {
+        "breakfast": [
+          "Chia pudding",
+          "Premium almond milk",
+          "Berries",
+          "Premium nuts",
+          "Coconut"
+        ],
+        "lunch": [
+          "Lentil soup",
+          "Whole grain bread",
+          "Green salad",
+          "Flax seeds",
+          "Olive oil"
+        ],
+        "dinner": [
+          "Mushroom risotto",
+          "Nutritional yeast",
+          "Mixed vegetables",
+          "Premium oil"
+        ],
+        "snacks": [
+          "Roasted chickpeas",
+          "Premium berries"
+        ]
+      },
+      "Friday": {
+        "breakfast": [
+          "Whole grain pancakes",
+          "Maple syrup",
+          "Banana",
+          "Premium nuts",
+          "Berries"
+        ],
+        "lunch": [
+          "Tempeh burger",
+          "Premium whole wheat bun",
+          "Lettuce",
+          "Tomato",
+          "Avocado"
+        ],
+        "dinner": [
+          "Vegetable curry",
+          "Coconut milk",
+          "Basmati rice",
+          "Premium oil"
+        ],
+        "snacks": [
+          "Premium protein shake",
+          "Apple"
+        ]
+      },
+      "Saturday": {
+        "breakfast": [
+          "Tofu and vegetable hash",
+          "Whole grain toast",
+          "Turmeric",
+          "Olive oil"
+        ],
+        "lunch": [
+          "Quinoa tabbouleh",
+          "Chickpeas",
+          "Mixed vegetables",
+          "Premium lemon dressing"
+        ],
+        "dinner": [
+          "Bean and vegetable tacos",
+          "Salsa",
+          "Premium avocado",
+          "Cilantro"
+        ],
+        "snacks": [
+          "Premium nuts",
+          "Dark chocolate"
+        ]
+      },
+      "Sunday": {
+        "breakfast": [
+          "Overnight oats",
+          "Premium almond butter",
+          "Chia seeds",
+          "Berries",
+          "Honey"
+        ],
+        "lunch": [
+          "Premium Buddha bowl",
+          "Mixed vegetables",
+          "Premium tahini sauce",
+          "Nuts"
+        ],
+        "dinner": [
+          "Lentil bolognese",
+          "Whole wheat pasta",
+          "Salad",
+          "Olive oil"
+        ],
+        "snacks": [
+          "Premium energy bars",
+          "Premium almonds"
+        ]
+      }
+    }
+  }
+}

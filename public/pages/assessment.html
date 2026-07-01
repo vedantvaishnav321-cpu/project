@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Assessment</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="assessment.html">Assessment</a>
+        <a href="workout-plans.html">Workout Plans</a>
+        <a href="diet-plans.html">Diet Plans</a>
+        <a href="pricing.html">Pricing</a>
+    </nav>
+    <div class="app-status" id="appDataStatus" role="status" aria-live="polite" style="display: none;"></div>
+    <div class="app-error" id="appDataError" role="alert" style="display: none;"></div>
+
+    <section class="auth-panel" aria-label="Account access">
+        <div class="auth-header">
+            <h2>Account Sync</h2>
+            <p id="authStatus">Sign in to sync plans and subscriptions</p>
+        </div>
+        <div id="signedOutPanel" class="auth-grid">
+            <form id="signupForm" class="auth-form">
+                <h3>Create Account</h3>
+                <input type="text" id="signupName" placeholder="Name" autocomplete="name" required>
+                <input type="email" id="signupEmail" placeholder="Email" autocomplete="email" required>
+                <input type="password" id="signupPassword" placeholder="Password" autocomplete="new-password" minlength="8" required>
+                <button type="submit" class="small-action-btn">Sign Up</button>
+            </form>
+            <form id="loginForm" class="auth-form">
+                <h3>Login</h3>
+                <input type="email" id="loginEmail" placeholder="Email" autocomplete="email" required>
+                <input type="password" id="loginPassword" placeholder="Password" autocomplete="current-password" required>
+                <button type="submit" class="small-action-btn">Login</button>
+            </form>
+        </div>
+        <div id="signedInPanel" class="signed-in-panel" style="display: none;">
+            <span>Your data is saved to your account.</span>
+            <button type="button" id="logoutBtn" class="small-action-btn danger">Logout</button>
+        </div>
+        <div id="authMessage" style="display: none;"></div>
+    </section>
+
+    <section id="assessment" class="assessment">
+        <h2>Personalized Fitness Assessment</h2>
+        <p>Enter your details below to receive customized fitness recommendations</p>
+        <div class="assessment-container">
+            <div class="program-flow assessment-progress" aria-label="Personal program flow">
+                <span class="flow-step active">Assessment</span>
+                <span class="flow-step">Workout Recommendation</span>
+                <span class="flow-step">Diet Plan</span>
+                <span class="flow-step">Complete Program</span>
+            </div>
+            <form class="assessment-form" id="assessmentForm">
+                <div class="profile-panel">
+                    <div class="form-group">
+                        <label for="profileName">Profile Name</label>
+                        <input type="text" id="profileName" name="profileName" maxlength="40" placeholder="Example: Vedant">
+                    </div>
+                    <div class="profile-actions">
+                        <select id="profileSelect" aria-label="Saved profiles">
+                            <option value="">Select a saved profile</option>
+                        </select>
+                        <button type="button" class="small-action-btn" id="saveProfileBtn">Save Profile</button>
+                        <button type="button" class="small-action-btn" id="loadProfileBtn">Load</button>
+                        <button type="button" class="small-action-btn danger" id="deleteProfileBtn">Delete</button>
+                        <button type="button" class="small-action-btn" id="loadDraftBtn" style="display: none;">Load Draft</button>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="age">Age (years)</label>
+                        <input type="number" id="age" name="age" min="10" max="100" placeholder="25" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="height">Height (cm)</label>
+                        <input type="number" id="height" name="height" min="100" max="250" placeholder="170" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="weight">Weight (kg)</label>
+                        <input type="number" id="weight" name="weight" min="30" max="300" step="0.1" placeholder="75" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="goal">Fitness Goal</label>
+                        <select id="goal" name="goal" required>
+                            <option value="">Select your goal</option>
+                            <option value="weight-loss">Weight Loss</option>
+                            <option value="muscle-gain">Muscle Gain</option>
+                            <option value="endurance">Endurance</option>
+                            <option value="flexibility">Flexibility</option>
+                            <option value="general-fitness">General Fitness</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="activity">Current Activity Level</label>
+                    <select id="activity" name="activity" required>
+                        <option value="">Select activity level</option>
+                        <option value="sedentary">Sedentary (little or no exercise)</option>
+                        <option value="light">Light (exercise 1-3 days/week)</option>
+                        <option value="moderate">Moderate (exercise 3-5 days/week)</option>
+                        <option value="very-active">Very Active (exercise 6-7 days/week)</option>
+                    </select>
+                </div>
+                <div class="form-error" id="assessmentError" style="display: none;"></div>
+                <div class="inline-status" id="assessmentStatus" role="status" aria-live="polite" style="display: none;"></div>
+                <button type="submit" class="assessment-btn">Get My Recommendations</button>
+            </form>
+
+            <div class="assessment-result" id="assessmentResult" style="display: none;">
+                <h3>Your Personalized Recommendations</h3>
+                <div class="program-flow" aria-label="Personal program flow">
+                    <span class="flow-step active">Assessment</span>
+                    <span class="flow-step">Workout Recommendation</span>
+                    <span class="flow-step">Diet Plan</span>
+                    <span class="flow-step">Complete Program</span>
+                </div>
+                <div class="result-content">
+                    <div class="result-card">
+                        <h4>BMI Status</h4>
+                        <p id="bmiInfo"></p>
+                    </div>
+                    <div class="result-card">
+                        <h4>Recommended Program</h4>
+                        <p id="programInfo"></p>
+                    </div>
+                    <div class="result-card">
+                        <h4>Daily Calorie Target</h4>
+                        <p id="calorieInfo"></p>
+                    </div>
+                    <div class="result-card">
+                        <h4>Weekly Schedule</h4>
+                        <p id="scheduleInfo"></p>
+                    </div>
+                    <div class="result-card full-width">
+                        <h4>Personalized Tips</h4>
+                        <ul id="tipsInfo"></ul>
+                    </div>
+                </div>
+                <button class="reset-btn" onclick="resetAssessment();">Start Over</button>
+                <button class="proceed-btn" onclick="showWorkoutPlan();">Next: View Workout Plan</button>
+                <button class="reset-btn print-btn" onclick="shareCurrentProgram('assessment');">Share Assessment</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Gym Homepage. All rights reserved.</p>
+        <p>Contact: info@gym.com | Phone: +1-800-GYM-LIFE</p>
+    </footer>
+
+    <script src="../js/data-loader.js"></script>
+    <script src="../js/api-client.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/ui.js"></script>
+    <script src="../js/assessment.js"></script>
+    <script src="../js/diet.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>

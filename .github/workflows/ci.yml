@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      mysql:
+        image: mysql:8
+        env:
+          MYSQL_DATABASE: fitness_project
+          MYSQL_USER: fitness_user
+          MYSQL_PASSWORD: fitness_password
+          MYSQL_ROOT_PASSWORD: root_password
+        ports:
+          - 3306:3306
+        options: >-
+          --health-cmd="mysqladmin ping -h 127.0.0.1 -uroot -proot_password"
+          --health-interval=10s
+          --health-timeout=5s
+          --health-retries=10
+
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: mysql -h 127.0.0.1 -uroot -proot_password fitness_project < server/data/schema.sql
+      - run: mysql -h 127.0.0.1 -uroot -proot_password fitness_project < migrations/2026-05-24_mysql_persistence_migration.sql
+      - run: npm test
+        env:
+          JWT_SECRET: ci-test-secret-with-more-than-32-characters
+          DB_HOST: 127.0.0.1
+          DB_PORT: 3306
+          DB_USER: fitness_user
+          DB_PASSWORD: fitness_password
+          DB_NAME: fitness_project
+          DB_CONNECTION_LIMIT: 10
